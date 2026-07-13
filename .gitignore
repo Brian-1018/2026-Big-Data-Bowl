@@ -1,2 +1,45 @@
+# =========================
+# Data
+# =========================
 DATA/raw/*.csv
 
+# =========================
+# Python virtual environment
+# =========================
+venv/
+.venv/
+.env
+.env/
+ENV/
+
+# =========================
+# Python cache / compiled
+# =========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# =========================
+# Jupyter Notebook
+# =========================
+general_check.ipynb
+
+# =========================
+# VS Code
+# =========================
+.vscode/
+!.vscode/settings.json
+!.vscode/extensions.json
+
+# =========================
+# macOS system files
+# =========================
+.DS_Store
+
+# =========================
+# Logs & temp files
+# =========================
+*.log
+*.tmp
+*.swp
